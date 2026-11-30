@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gcm-class"
+version = "0.1.0"
+description = "Patient-level peritoneal metastasis MRI classification with masked axial RankMIL"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26,<3",
+    "scipy>=1.11,<2",
+    "nibabel>=5.2,<6",
+    "scikit-learn>=1.4,<2",
+    "torch>=2.7,<3",
+    "torchvision>=0.22,<1",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+gcm-class = "gcm_class.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

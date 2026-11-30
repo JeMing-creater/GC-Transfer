@@ -1,0 +1,3 @@
+include examples/manifest.example.csv
+include docs/release.md
+include tests/test_contract.py

@@ -1,0 +1,7 @@
+patient_id,split,label,t2_fs,adc
+example_001,train,0,scans/example_001_t2_fs.nii.gz,scans/example_001_adc.nii.gz
+example_002,train,1,scans/example_002_t2_fs.nii.gz,scans/example_002_adc.nii.gz
+example_003,val,0,scans/example_003_t2_fs.nii.gz,scans/example_003_adc.nii.gz
+example_004,val,1,scans/example_004_t2_fs.nii.gz,scans/example_004_adc.nii.gz
+example_005,test,0,scans/example_005_t2_fs.nii.gz,scans/example_005_adc.nii.gz
+example_006,test,1,scans/example_006_t2_fs.nii.gz,scans/example_006_adc.nii.gz
